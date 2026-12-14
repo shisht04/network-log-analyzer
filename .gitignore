@@ -1,0 +1,4 @@
+out/
+*.class
+report.csv
+blocklist.txt
